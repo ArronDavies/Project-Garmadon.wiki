@@ -8,6 +8,7 @@
   "ip": "127.0.0.1",
   "port": 1001,
   "playerCount": 3,
+  "maxPlayerCount": 32,
   "players":["John", "Jeremy", "Sam Pound"],
   "keepAlive": 1612442147,
   "zone": 1200
