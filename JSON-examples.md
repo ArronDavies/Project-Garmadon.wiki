@@ -9,7 +9,7 @@
   "port": 1001,
   "playerCount": 3,
   "players":["John", "Jeremy", "Sam Pound"],
-  "KeepAlive": 1612442147
+  "keepAlive": 1612442147
 }
 ```
 
@@ -18,7 +18,7 @@
 ```json
 {
   "type": 2,
-  "KeepAlive": 1612442147
+  "keepAlive": 1612442147
 }
 ```
 
