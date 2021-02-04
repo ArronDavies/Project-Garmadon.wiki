@@ -9,7 +9,8 @@
   "port": 1001,
   "playerCount": 3,
   "players":["John", "Jeremy", "Sam Pound"],
-  "keepAlive": 1612442147
+  "keepAlive": 1612442147,
+  "zone": 1200
 }
 ```
 
